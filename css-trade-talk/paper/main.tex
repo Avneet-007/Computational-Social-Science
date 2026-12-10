@@ -1,0 +1,217 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+% All result numbers come from analysis.py (results_macros.tex and country_table.tex).
+% To update them: rerun analysis.py and re-upload those two files. Do not type numbers by hand.
+\input{results_macros}
+
+\begin{document}
+
+\title{Do Countries Practice What They Preach?\\ Trade Talk and Trade Policy at the United Nations, 2015--2025}
+
+\author{\IEEEauthorblockN{Avneet Kaur Sandhu}
+\IEEEauthorblockA{Plaksha University}}
+
+\maketitle
+
+% ---------------------------------------------------------------------------
+\begin{abstract}
+Governments often praise open trade at the United Nations while announcing measures that restrict it. I ask how much 16 major economies talk about trade in the UN General Debate, what they say, and whether it matches the trade measures they announce. The data are 176 speeches from the UN General Debate Corpus (2015--2025) and 29,350 national trade measures from Global Trade Alert. Behavior is summarized as an openness score: the share of a country's announced measures that are liberalising. Speech is measured in two ways, by how much trade talk a speech contains and by the stance of each of its 369 trade sentences. Trade gets little attention. The median speech spends 1.8\% of its words on it, and 35\% of speeches never mention it. Countries that announce more measures talk more about trade, but this holds only between countries, not for one country over time. Almost all trade talk favours openness (\PctOpenCoded\% of coded sentences), and \NRestrUSA{} of the \NRestr{} restrictive sentences come from the United States. Stance is unrelated to openness (\StanceCountry), and this does not change in any robustness check. \DivTopNames{} show the widest gap between open talk and restrictive measures.
+\end{abstract}
+
+\begin{IEEEkeywords}
+UN General Debate, text as data, trade policy, Global Trade Alert, protectionism, content analysis
+\end{IEEEkeywords}
+
+% ---------------------------------------------------------------------------
+\section{Introduction}
+
+Every September, heads of government speak at the UN General Assembly, and many of them back open markets and a rules-based trading system. In the same years, governments have announced thousands of measures that discriminate against foreign firms. Does a country's talk at the UN match its own trade policy? The question is simple, but nobody has answered it with country-level data.
+
+International relations has long studied the gap between what states say and what they do. Krasner calls sovereignty ``organized hypocrisy'' \cite{krasner1999}, borrowing Brunsson's idea of organizations whose talk and actions come apart \cite{brunsson1989}. Fearon separates cheap statements from costly signals \cite{fearon1997}, and Hafner-Burton and Tsutsui find that states sign human rights treaties without changing their practices \cite{hafnerburton2005}. Trade is a good place to test this, because both sides can now be measured with the large-scale data that computational social science relies on \cite{lazer2009}: speeches through the UN General Debate Corpus \cite{baturo2017,jankin2025} and policy through Global Trade Alert (GTA) \cite{gta_coverage}.
+
+The paper has three research questions (framework in the Appendix, Fig.~\ref{fig:framework}):
+\begin{itemize}
+\item \textbf{RQ1:} Do countries that act more on trade also talk more about it?
+\item \textbf{RQ2:} Does the stance of a country's trade talk match the openness of its trade measures?
+\item \textbf{RQ3:} Which countries show the largest gap between talk and action, and what do countries talk about when they talk about trade?
+\end{itemize}
+I study 16 large trading economies from 2015 to 2025. These years include the US--China trade war \cite{fajgelbaum2022}, the pandemic and the 2025 tariff increases.
+
+As far as I know, this is the first study to set what individual countries say about trade at the UN against the measures the same countries announce. It also shows that trade fills only a small part of General Debate speeches, which matters for anyone using word lists to measure narrow topics in this corpus. Finally, most GTA ``restrictive'' measures turn out to be state support rather than border barriers, so I report results both ways. The project also produces a file of 369 trade sentences with labels.
+
+I wrote down and froze the analysis rules before comparing any speech score with any behavior score. Later changes are logged in the protocol.
+
+% ---------------------------------------------------------------------------
+\section{Related Work}
+
+\subsection{UN speeches as data}
+Baturo, Dasandi and Mikhaylov built the UN General Debate Corpus and used it to estimate state preferences \cite{baturo2017}. It now runs from 1946 to the present \cite{jankin2025}. Other studies connect the speeches to outcomes. Countries whose rhetoric is close to a major power's receive more aid from it \cite{mitra2024}; EU members' speeches can be set beside their voting \cite{hosli2024}; and leaders speak differently from other delegates \cite{baturo2024}. Watanabe and Zhou sort the speeches into topics with a semisupervised method \cite{watanabe2020}.
+
+Kentikelenis and Voeten \cite{kentikelenis2021} come closest to this paper. They find passages about the liberal economic order (GATT/WTO, the IMF, the World Bank, free trade) in speeches from 1970 to 2018 with a dictionary, then hand-code each one on a scale from exit to endorsement. Openness enters their work only through broad structural indices, not through each government's policy decisions. I use a similar find-and-code approach, but compare the result with the measures each country announces, for 2015--2025.
+
+\subsection{Measuring trade behavior}
+GTA records government measures that change how foreign commercial interests are treated compared with domestic ones, and rates each as Red, Amber or Green \cite{gta_coverage}. Its reports weigh discriminatory against liberalising measures; one found that G20 discriminatory measures outnumbered liberalising ones by more than three to one \cite{evenett2014}. Another checked G20 leaders' pledges against protectionism against what they actually did \cite{evenett2013}. Juh\'asz et al.\ use GTA to study industrial policy and find that subsidies make up more of the recorded measures than tariffs \cite{juhasz2022}. They point out limits that also apply here. Counts are unweighted, coverage may favour richer countries, and recent years may be filled in later.
+
+\subsection{Text methods and validation}
+Dictionary methods are easy to inspect, but they have to be checked against human reading \cite{grimmer2013,young2012,grimmer2022}. Scaling methods such as Wordscores are one alternative \cite{laver2003}. Keyword lists also miss relevant text \cite{king2017}. Any coding of text should come with a reliability check \cite{krippendorff2018}, because even human coders make systematic errors \cite{mikhaylov2012}. Large language models are a newer option: they match or beat crowd workers on stance and topic labelling \cite{gilardi2023,tornberg2025}, though they work best alongside human coders rather than in their place \cite{ziems2024}.
+
+% ---------------------------------------------------------------------------
+\section{Datasets}
+
+\subsection{UN General Debate Corpus}
+I use version 14 of the corpus \cite{ungdc_v14}, which has 11,141 English-language speeches from 1946 to 2025, one per country per session. Official transcripts were not yet available for 2025, so those speeches were transcribed from interpretation audio with Whisper; some 2024 statements were also machine-translated or transcribed. Earlier years use official UN translations.
+
+\subsection{Global Trade Alert}
+The GTA export contains 51,802 interventions announced between 1 January 2015 and 12 October 2026 \cite{gta_data}. Each record gives the implementing jurisdiction, the level of government, the type of intervention, the announcement date and GTA's rating (Red 40,220; Amber 2,977; Green 8,603; 2 labelled ``Liberalising''). GTA defines Red as a measure that ``almost certainly discriminates against foreign commercial interests'', Amber as one that ``likely discriminates'', and Green as one that ``liberalises trade on a non-discriminatory basis'' \cite{gta_coverage}.
+
+\subsection{Panel}
+The panel covers 16 economies: the United States, China, India, Japan, Brazil, Canada, Russia, the United Kingdom, South Korea, Mexico, Indonesia, Turkiye, Saudi Arabia, South Africa, Australia and Argentina, from 2015 to 2025 (176 country-years). EU members are left out because the EU sets trade policy as a bloc and GTA lists EU measures under every member's name. Every country has a speech in every year. Table~\ref{tab:data} summarizes the data.
+
+\begin{table}[t]
+\centering
+\caption{Data used in the analysis}
+\label{tab:data}
+\begin{tabular}{@{}lr@{}}
+\toprule
+Item & Value \\
+\midrule
+Countries $\times$ years & 16 $\times$ 11 = 176 \\
+Speeches in panel & 176 \\
+GTA national measures in scope & 29,350 \\
+\quad restrictive (Red + Amber) & 22,515 \\
+\quad liberalising (Green) & 6,835 \\
+Trade sentences found in speeches & 369 \\
+\quad open / restrictive / neutral & \NOpen{} / \NRestr{} / \NNeutral{} \\
+\quad not about trade policy & \NNotTrade{} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ---------------------------------------------------------------------------
+\section{Methodology}
+
+Fig.~\ref{fig:pipeline} shows the pipeline. The code is shared with the project materials.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/fig_pipeline.png}
+\caption{Research pipeline. The behavior side (top) turns GTA measures into an openness score, and the speech side (bottom) turns speeches into talk volume and trade stance. A rank-based comparison of the two answers RQ1--RQ3. Diagram made in draw.io.}
+\label{fig:pipeline}
+\end{figure*}
+
+\subsection{Behavior: openness score}
+I keep GTA measures taken at the national level by a single country, dated by announcement, for the 16 countries and 2015--2025. Following GTA's ratings, Red and Amber measures count as restrictive and Green as liberalising \cite{gta_coverage}. For country $c$ in year $t$, with $R_{ct}$ restrictive and $L_{ct}$ liberalising measures,
+\begin{equation}
+\text{Openness}_{ct} = 1 - \frac{R_{ct}}{R_{ct} + L_{ct}} = \frac{1}{1 + R_{ct}/L_{ct}} .
+\end{equation}
+The second form is the discriminatory-to-liberalising ratio from GTA reports \cite{evenett2014}, rescaled to run from 0 to 1 so that it still works when $L_{ct}=0$. I use a share rather than a count because the number of recorded measures varies a lot between countries and years, partly because of uneven coverage. Country-years with fewer than five measures would be dropped, but there are none. The score describes the mix of recorded measures, not how open an economy is.
+
+I also report two other versions, one with Red measures only and one with border measures only (tariffs, quotas, bans, export taxes, trade defence and similar). For the border version, \NBorderCY{} of 176 country-years have the five measures needed. Two breaks in the data were flagged in advance. In 2020 the UK, Australia, South Korea and the US recorded at least four times their 2015--2019 average number of measures, probably in part because of pandemic measures \cite{evenett2022}. China's restrictive measures drop from 640 in 2024 to 157 in 2025, possibly because of reporting lags; I keep China 2025 with a flag.
+
+\subsection{Speech: trade talk and trade stance}
+A sentence is trade-related if it contains a trade term (trade, tariffs, WTO, protectionism, market access, supply chains, imports, exports, unilateral sanctions, export controls, economic coercion), unless the only match is a non-economic use such as ``arms trade''. \emph{Talk volume} is trade sentences per 1,000 words of a speech.
+
+For \emph{trade stance}, each trade sentence gets one label from a written codebook: \emph{open} (supports open or rules-based trade, or criticizes protectionism or sanctions), \emph{restrictive} (supports or defends trade restrictions, including sanctions), \emph{neutral} or \emph{not-trade}. Each also gets one theme. Sentences were presented in random order, each with the sentences before and after it as context. Following recent work showing that large language models can annotate political text at or above the level of crowd workers \cite{gilardi2023,tornberg2025,ziems2024}, a model (Claude) proposed first-pass labels, and I reviewed all \NReviewed{} against the codebook, changing none. For a country with $O$ open, $X$ restrictive and $N$ neutral sentences,
+\begin{equation}
+\text{Stance} = \frac{O - X}{O + X + N} \in [-1, 1].
+\end{equation}
+The score has the same form as the left--right index of the Manifesto Project, which subtracts the share of sentences coded on one side from the share coded on the other \cite{lowe2011}. Lowe et al.\ propose a log-odds alternative; I use the simpler difference because many countries have no restrictive sentences, which makes a log ratio unstable. Most speeches have only one or two trade sentences, so the main stance measure pools each country's sentences across all years.
+
+\subsection{Comparison}
+Speeches in year $t$ are paired with measures in year $t$. The openness score is skewed (skewness 0.88), so I use Spearman rank correlations and rank-standardize ($rz$) both sides of the divergence \cite{conover1981}:
+\begin{equation}
+D_c = rz(\text{Stance}_c) - rz(\overline{\text{Openness}}_c),
+\end{equation}
+A high value means a country talks more openly than it acts, compared with the other 15.
+
+% ---------------------------------------------------------------------------
+\section{Results}
+
+\subsection{Trade behavior}
+Openness averages 0.26 over the 176 country-years (range 0 to 0.88). Pooled over all years, it goes from about 0.06 for the UK and China to 0.73 for Australia. The main and Red-only versions correlate at 0.99. Most restrictive measures are not border barriers. Financial grants alone are 37\% of them and state support of all kinds about 57\%, against about 7\% for import tariffs. Appendix Fig.~\ref{fig:behavior} shows measure counts over time and the openness score.
+
+\subsection{How much countries talk about trade}
+Trade is a minor topic in General Debate speeches (Fig.~\ref{fig:talk}). The 176 speeches hold 369 trade sentences, a median of one per speech. Sixty-two speeches (35\%) have none, and the median share of a speech's words in trade sentences is 1.8\%. Only 21 speeches say ``free trade''. The United States talks about trade the most, and Saudi Arabia, Turkiye and South Korea the least.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/trade_content_check.png}
+\caption{Left: trade-related sentences per speech (176 speeches). Right: average trade sentences per speech by country, 2015--2025.}
+\label{fig:talk}
+\end{figure*}
+
+\subsection{RQ1: Does talk volume track action volume?}
+Between countries, yes. Countries that announce more measures on average also talk more about trade (\TalkCountry; 95\% interval \TalkCountryCI). Pooled over country-years the link is weaker (\TalkPooled), and it remains when flagged country-years are dropped (\TalkUnflagged). Within a country over time it vanishes (\TalkWithin), so a country does not talk more about trade in years when it announces more measures. How much a country talks about trade looks like a fixed habit of its diplomacy, not a reaction to its own policy.
+
+\subsection{RQ2: Trade stance and openness}
+Nearly all trade talk favours openness. Of the \NCoded{} coded sentences, \PctOpenCoded\% are open, and \NStanceAboveHalf{} of 16 countries have a stance above 0.5. Restrictive talk comes mostly from one country: \NRestrUSA{} of the \NRestr{} restrictive sentences are from the United States, almost all in 2017--2020 and 2025. Only \NegStanceNames{} have a negative stance.
+
+Stance is unrelated to openness (Fig.~\ref{fig:stance}; \StanceCountry). The same holds with border-only openness (\StanceBorder), without sanctions sentences (\StanceNoSanc), and speech by speech (\StanceSpeech; for speeches with two or more coded sentences, \StanceSpeechTwo). With only 16 countries, the test can pick up only strong links. The 95\% interval for the main estimate runs from \StanceCountryCI, so a moderate link is still possible, though every estimate sits near zero.
+
+The divergence ranking (RQ3; Fig.~\ref{fig:stance}, right; Table~\ref{tab:country} in the Appendix) puts \DivTopNames{} at the top, with open talk and mostly restrictive measures. \DivBottomNames{} are at the bottom: their measures are more liberalising than their talk would suggest. The ranking correlates at \DivBorderCorr{} with the one based on border-only openness. Countries with fewer than ten coded sentences (\FewSentNames) are less certain.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/fig_stance_openness.png}
+\caption{Left: trade stance in UN speeches against mean openness score, with marker size showing the number of coded sentences. Right: divergence ranking. Positive values mean a country talks more openly than it acts, compared with the other countries.}
+\label{fig:stance}
+\end{figure*}
+
+\subsection{RQ3: Divergence and themes}
+What countries talk about follows events (Appendix, Fig.~\ref{fig:themes}). Protectionism peaks in 2018--2019 and the WTO in 2018, during the US--China trade war \cite{fajgelbaum2022}. Supply chains lead in 2020 and 2022, the years of the pandemic and the start of the war in Ukraine. Sanctions and economic coercion come up more often from 2023.
+
+% ---------------------------------------------------------------------------
+\section{Conclusion and Limitations}
+
+On this evidence, countries do not practice what they preach at the UN. Nearly all of them present themselves as defenders of open, rules-based trade, yet most of the measures they announce are restrictive, and the tone of their trade talk has nothing to do with how restrictive those measures are. Countries seem to use the General Debate to show support for an open order, not to describe their own policy. The United States is the exception: its speeches openly defended its tariffs. How much a country talks about trade does match how active it is on trade, but only when countries are compared with each other.
+
+The openness score has limits. As a share, it ignores how many measures a country takes. Every measure counts the same because the data have no trade-value weights. It depends on how fully GTA records each kind of measure, which may vary by country \cite{juhasz2022}, and it counts announcements, not barriers actually applied. Half or more of restrictive measures are state support, which is why I report the border-only version. This matters most for China, whose openness rises from 0.08 to 0.46 when only border measures count. The GTA export covered only G20 economies, so the panel has 16 countries. The 2020 jump and China's 2025 drop are flagged but not explained.
+
+On the speech side, the labels were checked by a single reviewer working from model suggestions, so no independent-coder reliability figure is reported \cite{krippendorff2018,ziems2024}. Keyword matching also misses trade talk that uses none of the terms \cite{king2017}. Because most speeches say little about trade, stance is pooled by country, and for some countries it rests on a handful of sentences. Speeches from 2024--2025 were partly machine-translated or transcribed. They have somewhat more trade talk than earlier years, which could come from events or from the change in transcription.
+
+With 16 countries, the analysis is descriptive. It cannot show that speeches shape policy or the other way round, and a gap between words and actions does not prove insincerity. A second, independent coder would allow agreement to be reported. After that, a full GTA export would allow more countries, measures could be weighted by the trade they affect, and the 2026 speeches would show what changed after the 2025 tariffs.
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+% ---------------------------------------------------------------------------
+\appendix
+
+\begin{table}[h]
+\centering
+\caption{Country results, ordered by divergence. Coded = open, restrictive and neutral trade sentences; Openness and Border = mean openness, all measures and border measures only. $^\dagger$ fewer than ten coded sentences.}
+\label{tab:country}
+\resizebox{\columnwidth}{!}{\input{country_table}}
+\end{table}
+
+\begin{figure*}[h]
+\centering
+\includegraphics[width=0.8\textwidth]{figures/fig_framework.png}
+\caption{Research framework: what countries say (UN speeches) against what they do (GTA measures), with the three research questions. Diagram made in draw.io.}
+\label{fig:framework}
+\end{figure*}
+
+\begin{figure*}[h]
+\centering
+\includegraphics[width=0.85\textwidth]{figures/behavior_side_progress.png}
+\caption{Left: GTA national measures per year for five countries; the 2020 jump and China's 2025 drop are flagged. Right: openness score by country and year (dark = mostly restrictive measures).}
+\label{fig:behavior}
+\end{figure*}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_themes.png}
+\caption{Themes of trade sentences by year (not-trade sentences excluded).}
+\label{fig:themes}
+\end{figure}
+
+\end{document}

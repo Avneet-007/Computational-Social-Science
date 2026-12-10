@@ -1,0 +1,148 @@
+{
+  "labels": {
+    "open": 245,
+    "neutral": 69,
+    "restrictive": 36,
+    "not-trade": 19
+  },
+  "review": {
+    "reviewed": 369,
+    "total": 369,
+    "labels_changed": 0,
+    "pct_changed": 0.0,
+    "themes_changed": 0,
+    "kappa_ai_vs_final": 1.0
+  },
+  "talk_vs_measures_pooled": {
+    "rho": 0.27,
+    "p": 0.0,
+    "n": 176,
+    "ci_low": 0.12,
+    "ci_high": 0.41
+  },
+  "talk_vs_measures_country": {
+    "rho": 0.63,
+    "p": 0.009,
+    "n": 16,
+    "ci_low": 0.16,
+    "ci_high": 0.86
+  },
+  "rob_talk_count": {
+    "rho": 0.31,
+    "p": 0.0,
+    "n": 176,
+    "ci_low": 0.16,
+    "ci_high": 0.44
+  },
+  "rob_talk_excl_nontrade": {
+    "rho": 0.27,
+    "p": 0.0,
+    "n": 176,
+    "ci_low": 0.11,
+    "ci_high": 0.41
+  },
+  "rob_talk_vs_restr": {
+    "rho": 0.19,
+    "p": 0.01,
+    "n": 176,
+    "ci_low": 0.04,
+    "ci_high": 0.34
+  },
+  "rob_talk_unflagged": {
+    "rho": 0.25,
+    "p": 0.002,
+    "n": 151,
+    "ci_low": 0.08,
+    "ci_high": 0.4
+  },
+  "talk_vs_measures_within": {
+    "rho": 0.07,
+    "p": 0.359,
+    "n": 176,
+    "ci_low": -0.09,
+    "ci_high": 0.22
+  },
+  "border_valid_country_years": 156,
+  "stance_vs_openness_country": {
+    "rho": -0.02,
+    "p": 0.944,
+    "n": 16,
+    "ci_low": -0.53,
+    "ci_high": 0.51
+  },
+  "rob_stance_border": {
+    "rho": 0.06,
+    "p": 0.837,
+    "n": 16,
+    "ci_low": -0.48,
+    "ci_high": 0.56
+  },
+  "rob_stance_nosanc": {
+    "rho": -0.07,
+    "p": 0.799,
+    "n": 16,
+    "ci_low": -0.57,
+    "ci_high": 0.47
+  },
+  "rob_stance_pooledopen": {
+    "rho": -0.0,
+    "p": 0.987,
+    "n": 16,
+    "ci_low": -0.52,
+    "ci_high": 0.52
+  },
+  "speeches_with_stance": 107,
+  "stance_vs_openness_speech": {
+    "rho": -0.08,
+    "p": 0.439,
+    "n": 107,
+    "ci_low": -0.27,
+    "ci_high": 0.13
+  },
+  "rob_stance_speech_2plus": {
+    "rho": -0.14,
+    "p": 0.21,
+    "n": 81,
+    "ci_low": -0.36,
+    "ci_high": 0.09
+  },
+  "divergence_rank_corr_border": 0.78,
+  "top3_divergence": [
+    "CHN",
+    "JPN",
+    "KOR"
+  ],
+  "bottom3_divergence": [
+    "AUS",
+    "ARG",
+    "IND"
+  ],
+  "share_open_of_coded": 0.7,
+  "countries_stance_above_half": 12,
+  "countries_negative_stance": [
+    "USA",
+    "IND"
+  ],
+  "countries_few_sentences": [
+    "KOR",
+    "MEX",
+    "SAU",
+    "IND"
+  ],
+  "themes": {
+    "wto_rules": 66,
+    "other": 63,
+    "protectionism": 60,
+    "agreements": 50,
+    "development": 38,
+    "sanctions_coercion": 37,
+    "supply_chains": 36
+  },
+  "restrictive_by_country": {
+    "USA": 32,
+    "GBR": 2,
+    "AUS": 1,
+    "IND": 1
+  },
+  "label_file": "trade_labeling_REVIEW.xlsx"
+}

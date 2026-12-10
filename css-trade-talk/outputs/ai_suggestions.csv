@@ -1,0 +1,370 @@
+id,suggested_label,suggested_theme,reason
+S001,open,protectionism,Calls to lower trade barriers and stop politicizing trade
+S002,open,wto_rules,Praises the free-trade order as the foundation of progress
+S003,restrictive,protectionism,Defends its own tariffs on Chinese goods
+S004,restrictive,wto_rules,"Trade ""reform"" framed as stopping others exploiting the system"
+S005,open,other,Credits trade for Japan's growth
+S006,neutral,supply_chains,Supply-chain cooperation forum; no position on barriers
+S007,neutral,other,Oceans as lifeline of trade; no position
+S008,open,sanctions_coercion,Criticizes unilateral sanctions
+S009,open,wto_rules,"Supports new, fairer global trade rules"
+S010,open,protectionism,Criticizes return of protectionist practices
+S011,open,development,Preferential measures for least developed countries
+S012,open,development,Zero-tariff treatment for LDCs
+S013,open,supply_chains,Cuts tariffs on COVID-critical goods
+S014,open,wto_rules,Calls to unblock WTO dispute settlement
+S015,restrictive,agreements,Rejects multinational trade deals
+S016,open,sanctions_coercion,Says unilateral sanctions cause harm
+S017,neutral,other,Iran isolating itself from trade; not a trade-policy position
+S018,not-trade,other,"Aid and credit lines; ""trade settlement"" is incidental"
+S019,open,sanctions_coercion,Demands end of blockade of Cuba
+S020,open,development,Trade supports development (next sentence warns of protectionism)
+S021,neutral,wto_rules,Reports hosting a WTO meeting
+S022,neutral,supply_chains,Describes supply-chain disruption
+S023,restrictive,sanctions_coercion,Condemns countries that trade with North Korea
+S024,open,agreements,Pursuing a new trade deal
+S025,open,protectionism,Calls protectionism a barrier to development
+S026,open,agreements,Celebrates Mercosur-EU agreement
+S027,open,protectionism,Criticizes trade discrimination
+S028,open,agreements,Supports African Continental Free Trade Area
+S029,neutral,other,Exports lost to drought; fact only
+S030,open,development,Trade as key to development; next sentence backs open rules-based system
+S031,open,development,Fostering trade reduces poverty
+S032,neutral,other,Mixed: opposes fragmentation but threatens separate path
+S033,restrictive,wto_rules,"Attacks WTO for admitting rule-breakers; system ""in need of change"""
+S034,open,other,Champions free and fair trade
+S035,neutral,agreements,Describes ongoing trade relations
+S036,open,agreements,Opened new trade fronts in Asia-Pacific
+S037,open,other,Import expo and further opening up
+S038,open,sanctions_coercion,Criticizes illegal unilateral sanctions
+S039,neutral,supply_chains,Kept export logistics running; fact
+S040,open,other,Waved the flag of free trade
+S041,neutral,development,Asks for TRIPS waiver for vaccines; not about trade barriers
+S042,neutral,development,Aid for trade listed among aid sectors
+S043,restrictive,sanctions_coercion,Defends its sanctions on Russia
+S044,open,supply_chains,Rely on comparative advantage and markets
+S045,open,sanctions_coercion,Criticizes obstacles to its exports imposed by US and EU
+S046,open,agreements,Praises trade agreements
+S047,restrictive,protectionism,Defends hitting Brazil with tariffs
+S048,open,sanctions_coercion,Calls for lifting the Cuba blockade
+S049,open,wto_rules,Values rules and institutions that foster trade
+S050,open,protectionism,Tariffs and trade disputes undermine the trading regime
+S051,open,wto_rules,Highlights its own tariff cuts beyond WTO commitments
+S052,open,protectionism,Trade wars and subsidies make everyone poorer
+S053,open,sanctions_coercion,Calls unilateral sanctions illegitimate
+S054,open,agreements,Lists new trade agreements
+S055,open,agreements,Promotes progressive trade agreements (CETA)
+S056,open,protectionism,Protectionism threatens the international order
+S057,restrictive,protectionism,"Blames China's WTO entry for job losses; ""those days are over"""
+S058,restrictive,other,Announces export ban on waste (environmental reason)
+S059,open,wto_rules,Calls to rebuild the WTO
+S060,open,other,Highlights its lower tariffs and imports
+S061,open,supply_chains,Facilitate grain exports
+S062,restrictive,protectionism,Trade imbalance with China not acceptable (tariff context)
+S063,open,agreements,Promoting trade with regional partners
+S064,open,wto_rules,Supports revitalizing the WTO
+S065,open,other,Development depends on more trade
+S066,neutral,other,Multilateralism in general; trade only listed
+S067,neutral,development,Complains of unbalanced system; no position on barriers
+S068,neutral,supply_chains,Building resilient food supply chains at home
+S069,open,agreements,"Universal, transparent trade rules against exclusiveness"
+S070,open,agreements,Lists trade deals negotiated
+S071,open,protectionism,Free trade held hostage to trade wars
+S072,neutral,other,Plans to export renewable energy
+S073,open,supply_chains,Keep global anti-epidemic supply chains stable
+S074,neutral,other,Quotes WTO head on Brazil feeding the world
+S075,open,other,Open markets and free flow of trade
+S076,open,wto_rules,Criticizes US paralysis of WTO dispute settlement
+S077,restrictive,protectionism,Defends tariffs as a defense mechanism
+S078,open,sanctions_coercion,Demands lifting sanctions on Syria
+S079,neutral,development,Calls for inclusive trade and finance architecture
+S080,open,sanctions_coercion,Lists economic coercion as a challenge
+S081,open,supply_chains,Helped Ukrainian grain exports
+S082,not-trade,other,Exports of terrorism; metaphor
+S083,open,protectionism,Ending agricultural protectionism
+S084,open,protectionism,Open markets to resist protectionism
+S085,neutral,development,Aid project whose firms export
+S086,open,development,Criticizes trade discrimination against developing countries
+S087,neutral,supply_chains,Red Sea tensions affecting trade; calls de-escalation
+S088,open,sanctions_coercion,Criticizes illegal unilateral sanctions
+S089,neutral,other,Mixed: globalization helps but is no panacea
+S090,not-trade,other,Arms trade treaty
+S091,open,supply_chains,Opening up and stable supply chains
+S092,open,wto_rules,Values rules that enable trade
+S093,open,agreements,Decision to expand trade
+S094,restrictive,protectionism,Blames others' practices for trade deficit
+S095,open,protectionism,Criticizes trade used as a weapon
+S096,open,development,Strengthen link between trade and development
+S097,restrictive,sanctions_coercion,Defends tariffs on Brazil for political reasons
+S098,open,development,"Fairer, more predictable agricultural trade"
+S099,open,other,Wants trade with all nations
+S100,open,development,Criticizes trade policy volatility
+S101,neutral,development,Right to development in trading system policies
+S102,open,protectionism,Warns that countries are turning to protectionism
+S103,open,sanctions_coercion,Calls the Cuba embargo useless; wants it lifted
+S104,open,other,Firm supporter of a free and open trading system
+S105,not-trade,other,"Mentions ""export base"" only to describe the economy"
+S106,restrictive,supply_chains,Economic security; avoid dependence on those who weaponize trade
+S107,open,other,Strengthen trade so working people share the gains
+S108,open,agreements,"Diversifying trade, rules-based trade"
+S109,not-trade,other,Arms trade
+S110,open,agreements,"Values free, fair and reciprocal trade talks with US"
+S111,open,development,"Fairer, predictable agricultural trade system"
+S112,open,sanctions_coercion,Green corridors free from trade wars and sanctions
+S113,open,development,Benefits of free trade should reach all
+S114,open,supply_chains,Calls on countries not to ban food exports
+S115,open,other,Leaves protectionist tradition; adopts trade liberalization
+S116,neutral,other,Export incentives among domestic economic measures
+S117,neutral,other,Trade gained prominence; no position
+S118,neutral,other,Describes Trump restructuring trade; position unclear
+S119,restrictive,wto_rules,"WTO needs drastic change so China cannot ""game the system"""
+S120,open,agreements,Welcomes African Continental Free Trade Area
+S121,not-trade,other,"People smuggling as ""trade"""
+S122,open,supply_chains,Criticizes tariffs on goods needed against the virus
+S123,open,protectionism,Criticizes mercantilist policies that undermine trade consensus
+S124,open,wto_rules,Strengthen the multilateral trading system
+S125,neutral,supply_chains,Trade disruption as consequence of war
+S126,neutral,supply_chains,Seek resilient supply chains after COVID
+S127,restrictive,protectionism,Unfair trade practices threaten jobs
+S128,open,agreements,Launched trade negotiations with several countries
+S129,open,wto_rules,"Wants predictable, non-discriminatory trade rules"
+S130,open,wto_rules,Trade rules must keep pace with change
+S131,restrictive,wto_rules,"World trading system ""in dire need of change"" (US)"
+S132,open,wto_rules,"Wants rules-based, open multilateral trading system"
+S133,open,wto_rules,Committed to open world economy and WTO regime
+S134,open,sanctions_coercion,Prevent damage to trade regime from unilateral sanctions
+S135,open,supply_chains,Contributing to world trade with transport links
+S136,open,development,Works towards fairer global trade
+S137,neutral,supply_chains,Energy policy effects on supply chains
+S138,open,wto_rules,"Discuss trade issues in UN, WTO and G20"
+S139,open,protectionism,Will not retreat into protectionism
+S140,open,protectionism,Criticizes the easy answer of protectionism
+S141,open,other,Believes in free trade for all
+S142,restrictive,wto_rules,Trading system exploited by bad-faith nations (US)
+S143,open,other,Ready to export energy
+S144,open,other,Will strengthen the free trade system
+S145,open,protectionism,Condemns protectionism and sanctions as weapons
+S146,neutral,other,Global trade performed weakly; fact
+S147,open,agreements,Development through trade partnerships
+S148,open,sanctions_coercion,"Opposes sanctions, blockades and decoupling"
+S149,neutral,wto_rules,"Wants democratization of IMF, World Bank and WTO"
+S150,open,development,Asks for supportive trade policies
+S151,open,other,Aligning with high-standard trade rules; opening up
+S152,open,protectionism,Criticizes rich countries' protectionism and WTO paralysis
+S153,open,agreements,Trade opportunities from AfCFTA
+S154,open,wto_rules,WTO reform to prevent return of protectionism
+S155,open,sanctions_coercion,Unilateral trade practices and Cuba embargo harm nations
+S156,open,agreements,Strong trade relationships with Latin America
+S157,open,agreements,Trans-Pacific Partnership will open markets
+S158,open,other,Japan proved trade drives growth
+S159,restrictive,protectionism,Blames China's WTO entry for US job losses
+S160,open,wto_rules,Bolster free trade system
+S161,neutral,wto_rules,Reports hosting WTO conference
+S162,restrictive,protectionism,Trade must be fair and reciprocal (US)
+S163,not-trade,other,Export of revolutions
+S164,open,wto_rules,Preserve WTO dispute settlement
+S165,neutral,development,Helping energy transitions through trade
+S166,open,wto_rules,Committed to open rules-based system with WTO at centre
+S167,open,other,Free trade needed for investment and growth
+S168,open,other,Cut taxes to zero on thousands of products; trade grew
+S169,open,sanctions_coercion,Unilateral sanctions hinder peace
+S170,open,protectionism,Protectionism seductive but openness brings growth
+S171,open,other,Japan grew through free and open trade
+S172,open,development,Trade mobilizes resources for development
+S173,neutral,development,Identified trade opportunities at UN meetings
+S174,neutral,wto_rules,Hosting WTO conference to show integration
+S175,open,supply_chains,Criticizes borders and PPE supply-chain fights
+S176,open,other,Greater trade opportunities; opening wider
+S177,open,other,Always in favour of free trade
+S178,open,agreements,Updating NAFTA
+S179,open,wto_rules,Open world economy with WTO as cornerstone
+S180,open,sanctions_coercion,Criticizes US embargo on Cuba
+S181,open,supply_chains,Reversing integration is self-defeating
+S182,open,sanctions_coercion,Criticizes arbitrary unilateral sanctions
+S183,open,sanctions_coercion,Hopes for closer trade ties and end of Cuba embargo
+S184,not-trade,other,"Countries ""export"" radical groups"
+S185,open,protectionism,Warns inequality pushes countries to protectionism
+S186,neutral,other,Trade unsettles identities; no position
+S187,open,protectionism,Say no to unilateralism and protectionism
+S188,open,development,New bank to expand trade and investment
+S189,open,agreements,African Continental Free Trade Area
+S190,open,sanctions_coercion,Free world trade from barriers and sanctions
+S191,open,agreements,New trade deal with UK
+S192,neutral,supply_chains,Begins exporting rice
+S193,neutral,supply_chains,Complains about concentrated supply chains; no position on barriers
+S194,not-trade,other,"Carbon ""tariff"" is a pollution price, not trade"
+S195,open,sanctions_coercion,Criticizes illegal unilateral sanctions
+S196,open,sanctions_coercion,Condemns sanctions on Cuba and Zimbabwe
+S197,open,development,More inclusive multilateral trading system
+S198,restrictive,protectionism,Trade must be fair and reciprocal; US won't be taken advantage of
+S199,open,wto_rules,Concern at protectionist trends; supports WTO reform
+S200,open,agreements,Ready for new trade agreement with UK
+S201,open,development,Visited Africa to promote trade and investment
+S202,neutral,other,Maritime cooperation incl. trade; no position on barriers
+S203,neutral,other,Maritime security that enables trade
+S204,open,supply_chains,Supports mechanism to export blocked grain
+S205,open,wto_rules,Multilateral trade system with WTO as keystone
+S206,restrictive,protectionism,Uses tariffs to defend sovereignty
+S207,open,protectionism,"Oppose protectionism, uphold WTO free trade"
+S208,open,protectionism,"Criticizes protectionism, trade wars, sanctions replacing WTO rules"
+S209,neutral,development,Exports spent on debt service; about debt
+S210,open,wto_rules,Praises robust multilateral trade system
+S211,open,sanctions_coercion,Criticizes economic coercion; level playing field
+S212,neutral,development,Welcomes WTO patent proposals for vaccines
+S213,open,wto_rules,Upholds free trade system while defending its interests
+S214,neutral,development,Unfair trade arrangements threaten development
+S215,not-trade,other,AI could manage supply chains
+S216,open,wto_rules,International system makes trade fairer
+S217,open,sanctions_coercion,Criticizes economic coercion
+S218,open,sanctions_coercion,Opposes coercive measures and discriminatory trade
+S219,open,agreements,Japan and US advanced free trade
+S220,neutral,wto_rules,Non-market practices gained rules; position unclear
+S221,open,agreements,Relations built under flag of free trade
+S222,not-trade,other,Export of terrorism
+S223,open,protectionism,Protectionist measures cause economic doldrums
+S224,open,protectionism,Rules-based cooperation against protectionism
+S225,open,protectionism,Stop SPS rules being used for protectionism
+S226,restrictive,protectionism,Stood up to China's trade abuses
+S227,open,sanctions_coercion,Rejects sanctions and trade embargoes
+S228,open,agreements,Integration initiative based on WTO norms
+S229,neutral,supply_chains,Lists supply chains among challenges
+S230,open,development,Eliminate distortions in agricultural trade
+S231,open,agreements,Brought trade barriers down in Mercosur
+S232,open,agreements,Negotiating new trade agreements
+S233,open,wto_rules,Depends on open trade with predictable rules
+S234,open,agreements,Committed to Mercosur-EU and EFTA agreements
+S235,open,wto_rules,Rules-based system incl. free and fair trade
+S236,open,agreements,AfCFTA to increase trade
+S237,neutral,development,Preferential trade agreements for women
+S238,neutral,supply_chains,Concern about grip on supply chains
+S239,open,protectionism,Regrets that protectionism prevailed
+S240,open,agreements,Announces US-Mexico trade agreement
+S241,open,wto_rules,Resist efforts to undermine multilateral trade
+S242,open,wto_rules,WTO principles of free trade and open competition
+S243,open,wto_rules,Committed to WTO reform
+S244,open,supply_chains,Free trade should continue despite crisis
+S245,open,other,Trade is mutually beneficial
+S246,open,other,Ensure free trade
+S247,open,agreements,Revitalized trade negotiations
+S248,open,other,Import expo opens China's market
+S249,restrictive,protectionism,Blames China's WTO entry for lost factories
+S250,open,other,China's trade growth benefits the world
+S251,open,other,Japan grew as beneficiary of free trade
+S252,neutral,wto_rules,Long-standing WTO issues hurt developing countries
+S253,open,agreements,Concluded major trade agreements
+S254,open,other,Trade and investment liberalization
+S255,open,protectionism,Rising protectionism weakens institutions
+S256,open,agreements,AfCFTA as engine of growth
+S257,open,other,Safeguarding free and fair trade
+S258,neutral,other,Introduces US approach to China trade
+S259,neutral,supply_chains,Tariff volatility drives de-risking
+S260,open,development,Supports trade facilitation in Africa
+S261,open,development,Initiative to stimulate trade with Africa
+S262,open,wto_rules,Global cooperation on fair trade rules
+S263,open,other,Politics should pave the way for trade
+S264,open,wto_rules,Designing digital trade rules
+S265,open,agreements,WTO commitment and East Asian free-trade area
+S266,open,protectionism,Free trade held hostage to trade wars
+S267,restrictive,protectionism,Trade deficits and lost jobs as injustice to end
+S268,open,agreements,Want to trade with all on equal footing
+S269,not-trade,other,Illicit trading in oil and arms
+S270,open,protectionism,Trade wars harm humankind
+S271,not-trade,other,Export of social experiments
+S272,open,supply_chains,Black Sea grain exports
+S273,not-trade,other,Digital tech reorganized trade
+S274,open,protectionism,Protectionism is self-defeating
+S275,neutral,other,China a major trading partner; fact
+S276,restrictive,protectionism,US applying tariffs to other countries
+S277,open,protectionism,Protectionism boomerangs; decoupling hurts all
+S278,open,supply_chains,Safeguard global supply chains
+S279,open,wto_rules,Revitalize multilateral trading system
+S280,not-trade,other,"Countries ""export"" terrorism"
+S281,open,wto_rules,Settle trade frictions by rules and dialogue
+S282,open,agreements,Replacing NAFTA with new agreement
+S283,open,development,Implement WTO commitments on agriculture
+S284,open,wto_rules,Uphold WTO-centred trading system
+S285,restrictive,protectionism,"Wants ""fair and reciprocal"" balanced trade (US)"
+S286,restrictive,protectionism,Announces new tariffs on Chinese goods
+S287,neutral,agreements,Trade and Technology Council with EU
+S288,open,protectionism,Oppose unilateralism and protectionism
+S289,neutral,other,Increase non-oil exports; domestic economy
+S290,open,wto_rules,"Reform WTO, preserve openness"
+S291,neutral,wto_rules,Multilateral trading system has worsened
+S292,restrictive,supply_chains,"Friend-shore supply chains, end dependence"
+S293,open,wto_rules,Criticizes rule changes made outside WTO
+S294,open,agreements,Trade agreements with worker and environment safeguards
+S295,open,protectionism,Resolve trade frictions calmly
+S296,open,development,"Agricultural market access, end distorting subsidies"
+S297,open,wto_rules,Criticizes attacks on WTO commitments
+S298,open,other,Japan shares benefits of trade
+S299,neutral,other,Pacific forum discussed trade
+S300,neutral,other,Regional trade balance worsened
+S301,open,wto_rules,Leading WTO reform
+S302,open,other,UN should promote liberalized trade
+S303,open,protectionism,Data rules to counter protectionism
+S304,open,wto_rules,Uphold trade rules
+S305,open,agreements,Boosted trade with Europe
+S306,open,sanctions_coercion,Cuba blockade should be lifted
+S307,neutral,other,Brazil used to import food
+S308,open,wto_rules,Promotes WTO reform and trade agreements
+S309,restrictive,sanctions_coercion,Threatens tariffs on Russia
+S310,open,protectionism,Criticizes movements to stop trade
+S311,open,wto_rules,Bypassing WTO unbalances trade system
+S312,open,wto_rules,Supports rules-based trade and WTO reform
+S313,open,development,Trade central to sustainable development
+S314,not-trade,other,"Family shaped by love ""not trade"""
+S315,neutral,other,Criticizes UN telling countries how to trade
+S316,neutral,wto_rules,Reform trade governance for developing countries
+S317,open,protectionism,Protectionism must be curbed
+S318,open,supply_chains,Criticizes export controls still in force
+S319,open,wto_rules,Constructive cooperation in WTO
+S320,open,development,Trade grounded in clear rules with shared benefits
+S321,neutral,wto_rules,Shaping trade rules is a priority
+S322,restrictive,protectionism,Attacks China's practices to justify US response
+S323,neutral,other,Share of trade carried by sea; fact
+S324,open,wto_rules,Multilateral trading system fights protectionism
+S325,open,agreements,Trade agreements raising standards
+S326,open,wto_rules,Uphold WTO and open world economy
+S327,open,agreements,"AfCFTA, new era of trade"
+S328,open,agreements,New US-Korea trade deal
+S329,open,protectionism,Should not stand idle against protectionism
+S330,open,wto_rules,"Clear, negotiated trade rules"
+S331,neutral,supply_chains,Tackle supply-chain limits
+S332,neutral,other,Compares trade with climate; unclear
+S333,neutral,other,Canada as a trading nation
+S334,open,other,Open markets and free flow of trade
+S335,neutral,other,Green hydrogen for export
+S336,open,development,Trade and investment at heart of growth
+S337,open,supply_chains,Lift export controls and tariffs on COVID goods
+S338,open,other,Free trade system helped Asia grow
+S339,not-trade,other,"Likely transcription error (""imports"" for ""importance"")"
+S340,open,agreements,AfCFTA seamless trading area
+S341,open,agreements,EU agreement will enhance trade
+S342,neutral,wto_rules,China admitted to WTO; fact
+S343,not-trade,other,Exports of violence
+S344,open,sanctions_coercion,Calls for lifting Cuba blockade
+S345,restrictive,sanctions_coercion,Pushing countries to cut Iranian oil imports
+S346,open,other,Trade creates wealth
+S347,open,sanctions_coercion,Unilateral sanctions illegitimate
+S348,neutral,supply_chains,Resilient supply chains
+S349,restrictive,protectionism,Placed tariffs on Chinese goods
+S350,open,protectionism,Protectionism hampers SDGs
+S351,open,wto_rules,China kept its WTO commitments
+S352,neutral,supply_chains,Resilient supply chains against coercion
+S353,open,sanctions_coercion,Criticizes trade used as leverage
+S354,not-trade,other,Trading values for votes
+S355,open,wto_rules,WTO the only body for trade; reform it
+S356,neutral,other,Trade revived through employment
+S357,open,wto_rules,WTO needs reform mandate
+S358,open,agreements,Concluded trade negotiations
+S359,neutral,wto_rules,Reshape WTO to serve the poor
+S360,open,sanctions_coercion,Opposes economic coercion
+S361,restrictive,sanctions_coercion,Asks Europe to join tariffs on Russia
+S362,restrictive,protectionism,US applying tariffs
+S363,open,other,Region where countries trade and thrive
+S364,open,development,Trading relationships create jobs
+S365,neutral,supply_chains,Complains about supply-chain monopoly
+S366,open,agreements,Leadership on free trade agreements
+S367,open,protectionism,Resist rising protectionism
+S368,restrictive,agreements,"Renegotiating ""bad"" trade deals"
+S369,open,protectionism,Rejects protectionism
